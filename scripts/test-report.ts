@@ -14,7 +14,9 @@ try {
   commit = execSync("git rev-parse --short HEAD", { stdio: ["ignore", "pipe", "ignore"] })
     .toString()
     .trim();
-} catch {}
+} catch {
+  // Not a git checkout: report without a commit hash.
+}
 
 const lines: string[] = [
   "# WOS automated test report",
