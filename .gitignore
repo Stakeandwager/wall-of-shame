@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Environment and secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database and private evidence storage
+.pgdata/
+storage/
+evidence-private/
+uploads/
+
+# Generated test reports (exported per checkpoint, not tracked except the summary)
+reports/*.json
+reports/screenshots/
+reports/*.log
+!reports/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.next-local.pid

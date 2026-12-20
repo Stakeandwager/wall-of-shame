@@ -1,0 +1,18 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@wos/backend": ["../backend/src/index.ts"],
+      "@wos/backend/*": ["../backend/src/*"],
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../backend/src/**/*.ts"
+  ],
+  "exclude": ["node_modules", ".next"]
+}

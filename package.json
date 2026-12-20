@@ -1,0 +1,51 @@
+{
+  "name": "wos-wall-of-shame",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WOS — The Human Casualty Register. A public record of deaths, the events that caused them, documented responsibility where established, and the evidence behind every claim.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev frontend",
+    "build": "next build frontend",
+    "start": "next start frontend",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:local": "bash scripts/local-db.sh",
+    "demo:load": "tsx scripts/demo-load.ts",
+    "demo:remove": "tsx scripts/demo-remove.ts",
+    "demo:verify-clean": "tsx scripts/demo-verify-clean.ts",
+    "test": "vitest run",
+    "test:report": "vitest run --reporter=default --reporter=json --outputFile.json=reports/test-results.json && tsx scripts/test-report.ts",
+    "secrets:scan": "bash scripts/secret-scan.sh",
+    "editor:create": "tsx scripts/create-editor.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "eslint": "^10.17.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
